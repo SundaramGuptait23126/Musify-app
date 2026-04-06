@@ -1,0 +1,15 @@
+﻿Analyzing musify_app...
+
+  error - lib\screens\playlist_screen.dart:14:32 - Undefined name 'playlistProvider'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\widgets\song_tile.dart:102:6 - Expected to find ')'. - expected_token
+warning - lib\screens\playlist_detail_screen.dart:3:8 - Unused import: 'package:lucide_icons/lucide_icons.dart'. Try removing the import directive. - unused_import
+   info - lib\providers\audio_provider.dart:63:22 - 'ConcatenatingAudioSource' is deprecated and shouldn't be used. Use AudioPlayer.setAudioSources instead. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\player_screen.dart:47:67 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\player_screen.dart:154:66 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\theme\app_theme.dart:21:9 - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\widgets\glass_container.dart:45:35 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\widgets\glass_container.dart:48:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\widgets\glass_container.dart:55:32 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\widgets\glass_container.dart:56:32 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+11 issues found.

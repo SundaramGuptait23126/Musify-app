@@ -1,0 +1,10 @@
+﻿Analyzing musify_app...                                         
+
+warning - The value of 'refresh' should be used - lib\screens\home_screen.dart:47:17 - unused_result
+warning - The value of 'refresh' should be used - lib\screens\home_screen.dart:48:17 - unused_result
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\screens\library_screen.dart:269:17 - use_null_aware_elements
+   info - Unnecessary use of multiple underscores - lib\screens\library_screen.dart:309:26 - unnecessary_underscores
+  error - The method 'playPodcast' isn't defined for the type 'AudioController' - lib\screens\podcast_detail_screen.dart:191:73 - undefined_method
+   info - Unnecessary use of multiple underscores - lib\screens\podcast_screen.dart:182:42 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\podcast_screen.dart:264:32 - unnecessary_underscores
+

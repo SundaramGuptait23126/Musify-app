@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235745674011",
+    "project_id": "folio-f6ba4",
+    "storage_bucket": "folio-f6ba4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235745674011:android:28d51d256a23d3cddec9be",
+        "android_client_info": {
+          "package_name": "com.example.musify_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiFxThaapSSG1NJTO4fv4ms1LBgTSCvhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

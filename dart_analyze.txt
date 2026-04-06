@@ -1,0 +1,15 @@
+Analyzing musify_app...
+
+  error - lib\screens\home_screen.dart:70:40 - Methods can't be invoked in constant expressions. - const_eval_method_invocation
+  error - lib\screens\home_screen.dart:144:28 - Methods can't be invoked in constant expressions. - const_eval_method_invocation
+  error - lib\screens\home_screen.dart:169:51 - Methods can't be invoked in constant expressions. - const_eval_method_invocation
+  error - lib\screens\library_screen.dart:39:35 - Methods can't be invoked in constant expressions. - const_eval_method_invocation
+  error - lib\screens\profile_screen.dart:203:29 - Undefined name 'context'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\screens\profile_screen.dart:211:29 - Undefined name 'context'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\screens\profile_screen.dart:285:25 - Undefined name 'context'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\screens\profile_screen.dart:297:42 - Undefined name 'context'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\screens\settings_screen.dart:38:30 - The argument type 'String' can't be assigned to the parameter type 'BuildContext'.  - argument_type_not_assignable
+  error - lib\screens\settings_screen.dart:38:48 - 2 positional arguments expected by '_buildSectionTitle', but 1 found. Try adding the missing arguments. - not_enough_positional_arguments
+   info - lib\screens\library_screen.dart:40:19 - Unnecessary 'const' keyword. Try removing the keyword. - unnecessary_const
+
+11 issues found.

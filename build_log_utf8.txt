@@ -1,0 +1,296 @@
+﻿Launching lib\main.dart on A059 in debug mode...
+Running Gradle task 'assembleDebug'...                          
+flutter : Picked up 
+_JAVA_OPTIONS: -DJava.n
+et.preferIPV4Stack=true
+At line:1 char:1
++ flutter run > 
+build_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Picked up _JA   
+ VA...rIPV4Stack=tr    
+ue:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+lib/services/supabase_s
+ervice.dart:73:53: 
+Error: Member not 
+found: 
+'Playlist.fromMap'.
+    return (response 
+as List).map((map) => P
+laylist.fromMap(map)).t
+oList();
+                       
+                       
+      ^^^^^^^
+lib/services/supabase_s
+ervice.dart:73:67: 
+Error: A value of type 
+'List<dynamic>' can't 
+be returned from an 
+async function with 
+return type 'Future<Lis
+t<Playlist>>'.
+ - 'List' is from 
+'dart:core'.
+ - 'Future' is from 
+'dart:async'.
+ - 'Playlist' is from '
+package:musify_app/mode
+ls/song_model.dart' ('l
+ib/models/song_model.da
+rt').
+    return (response 
+as List).map((map) => P
+laylist.fromMap(map)).t
+oList();
+                       
+                       
+                    ^
+lib/services/supabase_s
+ervice.dart:94:19: 
+Error: Member not 
+found: 'Song.fromMap'.
+      return Song.fromM
+ap(songData); // 
+Assuming Song.fromMap 
+exists or similar 
+logic.
+                  
+^^^^^^^
+lib/services/supabase_s
+ervice.dart:95:8: 
+Error: A value of type 
+'List<dynamic>' can't 
+be returned from an 
+async function with 
+return type 
+'Future<List<Song>>'.
+ - 'List' is from 
+'dart:core'.
+ - 'Future' is from 
+'dart:async'.
+ - 'Song' is from 'pack
+age:musify_app/models/s
+ong_model.dart' ('lib/m
+odels/song_model.dart')
+.
+    }).toList();
+       ^
+lib/screens/root_screen
+.dart:42:25: Error: 
+The argument type 
+'List<Object>' can't 
+be assigned to the 
+parameter type 
+'List<Widget>'.
+ - 'List' is from 
+'dart:core'.
+ - 'Object' is from 
+'dart:core'.
+ - 'Widget' is from 'pa
+ckage:flutter/src/widge
+ts/framework.dart' ('..
+/../../Downloads/flutte
+r_windows_3.41.5-stable
+/flutter/packages/flutt
+er/lib/src/widgets/fram
+ework.dart').
+              
+children: screens,
+                       
+ ^
+lib/screens/profile_scr
+een.dart:214:37: 
+Error: Can't find ')' 
+to match '('.
+              return 
+GestureDetector(
+                       
+             ^
+lib/screens/profile_scr
+een.dart:13:29: Error: 
+Type 'ConsumerWidget' 
+not found.
+class ProfileScreen 
+extends ConsumerWidget 
+{
+                       
+     ^^^^^^^^^^^^^^
+lib/screens/profile_scr
+een.dart:17:38: Error: 
+Type 'WidgetRef' not 
+found.
+  Widget 
+build(BuildContext 
+context, WidgetRef 
+ref) {
+                       
+              ^^^^^^^^^
+lib/screens/profile_scr
+een.dart:190:33: 
+Error: Type 
+'WidgetRef' not found.
+  Widget _buildPlaylist
+sSection(WidgetRef 
+ref, String userId) {
+                       
+         ^^^^^^^^^
+lib/screens/profile_scr
+een.dart:17:38: Error: 
+'WidgetRef' isn't a 
+type.
+  Widget 
+build(BuildContext 
+context, WidgetRef 
+ref) {
+                       
+              ^^^^^^^^^
+lib/screens/profile_scr
+een.dart:190:33: 
+Error: 'WidgetRef' 
+isn't a type.
+  Widget _buildPlaylist
+sSection(WidgetRef 
+ref, String userId) {
+                       
+         ^^^^^^^^^
+lib/providers/playlist_
+provider.dart:3:1: 
+Error: 'Playlist' is 
+imported from both 'pac
+kage:musify_app/models/
+playlist_model.dart' 
+and 'package:musify_app
+/models/song_model.dart
+'.
+import '../models/song_
+model.dart';
+^^^^^^^^
+lib/screens/home_screen
+.dart:24:34: Error: 
+The getter 
+'songsProvider' isn't 
+defined for the type 
+'_HomeScreenState'.
+ - '_HomeScreenState' 
+is from 'package:musify
+_app/screens/home_scree
+n.dart' ('lib/screens/h
+ome_screen.dart').
+Try correcting the 
+name to the name of an 
+existing getter, or 
+defining a getter or 
+field named 
+'songsProvider'.
+    final songsAsync = 
+ref.watch(songsProvider
+);
+                       
+          ^^^^^^^^^^^^^
+lib/widgets/song_card.d
+art:199:44: Error: The 
+getter 'name' isn't 
+defined for the type 
+'Object?'.
+ - 'Object' is from 
+'dart:core'.
+Try correcting the 
+name to the name of an 
+existing getter, or 
+defining a getter or 
+field named 'name'.
+                      
+title: 
+Text(playlist.name, 
+style: const 
+TextStyle(color: 
+Colors.white)),
+                       
+                    
+^^^^
+lib/widgets/song_card.d
+art:201:95: Error: The 
+getter 'id' isn't 
+defined for the type 
+'Object?'.
+ - 'Object' is from 
+'dart:core'.
+Try correcting the 
+name to the name of an 
+existing getter, or 
+defining a getter or 
+field named 'id'.
+                       
+ await ref.read(playlis
+tsProvider.notifier).ad
+dSongToPlaylist(playlis
+t.id, song.id);
+                       
+                       
+                       
+                     ^^
+lib/widgets/song_card.d
+art:204:71: Error: The 
+getter 'name' isn't 
+defined for the type 
+'Object?'.
+ - 'Object' is from 
+'dart:core'.
+Try correcting the 
+name to the name of an 
+existing getter, or 
+defining a getter or 
+field named 'name'.
+                       
+   SnackBar(content: 
+Text('Added to 
+${playlist.name}')),
+                       
+                       
+                       
+ ^^^^
+Target kernel_snapshot_
+program failed: 
+Exception
+
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:compileFlutt
+erBuildDebug'.
+> Process 'command 'C:\
+Users\sundr\Downloads\f
+lutter_windows_3.41.5-s
+table\flutter\bin\flutt
+er.bat'' finished with 
+non-zero exit value 1
+
+* Try:
+> Run with 
+--stacktrace option to 
+get the stack trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at http
+s://help.gradle.org.
+
+BUILD FAILED in 5s
+Running Gradle task 'assembleDebug'...                              6.1s
+Error: Gradle task 
+assembleDebug failed 
+with exit code 1

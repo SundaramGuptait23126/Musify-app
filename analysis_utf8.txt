@@ -1,0 +1,38 @@
+﻿Analyzing musify_app...                                         
+
+warning - The value of 'refresh' should be used - lib\screens\home_screen.dart:47:17 - unused_result
+warning - The value of 'refresh' should be used - lib\screens\home_screen.dart:48:17 - unused_result
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\library_screen.dart:80:65 - deprecated_member_use
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\screens\library_screen.dart:269:17 - use_null_aware_elements
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\screens\library_screen.dart:304:48 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\library_screen.dart:309:26 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\playlist_detail_screen.dart:49:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\playlist_detail_screen.dart:50:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\podcast_detail_screen.dart:64:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\podcast_detail_screen.dart:84:76 - deprecated_member_use
+   info - Unnecessary 'this.' qualifier - lib\screens\podcast_detail_screen.dart:145:29 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\screens\podcast_detail_screen.dart:154:35 - unnecessary_this
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\screens\podcast_detail_screen.dart:167:72 - deprecated_member_use
+   info - Unnecessary 'this.' qualifier - lib\screens\podcast_detail_screen.dart:171:35 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\screens\podcast_detail_screen.dart:191:82 - unnecessary_this
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\podcast_detail_screen.dart:205:71 - deprecated_member_use
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\screens\podcast_detail_screen.dart:238:72 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\podcast_detail_screen.dart:240:99 - deprecated_member_use
+   info - Unnecessary 'this.' qualifier - lib\screens\podcast_detail_screen.dart:263:31 - unnecessary_this
+  error - Methods can't be invoked in constant expressions - lib\screens\podcast_screen.dart:156:86 - const_eval_method_invocation
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\screens\podcast_screen.dart:178:64 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\podcast_screen.dart:182:42 - unnecessary_underscores
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\screens\podcast_screen.dart:247:48 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\podcast_screen.dart:264:32 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:60:80 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:172:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:236:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:238:58 - deprecated_member_use
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\screens\search_screen.dart:208:48 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\theme\app_theme.dart:59:18 - argument_type_not_assignable
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\theme\app_theme.dart:119:18 - argument_type_not_assignable
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\widgets\podcast_card.dart:39:58 - deprecated_member_use
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\widgets\podcast_tile.dart:49:56 - deprecated_member_use
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\widgets\song_tile.dart:49:103 - deprecated_member_use
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\widgets\song_tile.dart:51:64 - deprecated_member_use
+

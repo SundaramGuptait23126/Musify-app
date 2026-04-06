@@ -1,0 +1,82 @@
+Analyzing musify_app...                                         
+
+   info - Don't invoke 'print' in production code - lib\providers\audio_provider.dart:104:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\audio_provider.dart:108:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\audio_provider.dart:112:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:27:7 - avoid_print
+warning - The '!' will have no effect because the receiver can't be null - lib\providers\playlist_provider.dart:21:74 - unnecessary_non_null_assertion
+warning - The '!' will have no effect because the receiver can't be null - lib\providers\playlist_provider.dart:31:52 - unnecessary_non_null_assertion
+   info - Don't invoke 'print' in production code - lib\providers\playlist_provider.dart:34:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\playlist_provider.dart:42:7 - avoid_print
+warning - Unused import: '../services/supabase_service.dart' - lib\providers\user_provider.dart:4:8 - unused_import
+warning - Unused import: '../widgets/source_section_card.dart' - lib\screens\artist_detail_screen.dart:5:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\create_screen.dart:72:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\create_screen.dart:79:43 - deprecated_member_use
+warning - Unused import: '../services/supabase_service.dart' - lib\screens\home_screen.dart:8:8 - unused_import
+warning - Unused import: '../providers/auth_provider.dart' - lib\screens\home_screen.dart:9:8 - unused_import
+warning - The value of the field '_isLoadingSpotify' isn't used - lib\screens\home_screen.dart:30:8 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:105:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:107:78 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:196:80 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:374:47 - deprecated_member_use
+  error - Undefined class 'SupabaseService' - lib\screens\library_screen.dart:26:9 - undefined_class
+  error - The method 'SupabaseService' isn't defined for the type '_LibraryScreenState' - lib\screens\library_screen.dart:26:44 - undefined_method
+  error - Undefined name 'authStateProvider' - lib\screens\library_screen.dart:44:27 - undefined_identifier
+   info - Don't invoke 'print' in production code - lib\screens\library_screen.dart:80:7 - avoid_print
+warning - Unused import: 'package:supabase_flutter/supabase_flutter.dart' - lib\screens\login_screen.dart:3:8 - unused_import
+warning - Unused import: '../services/auth_service.dart' - lib\screens\login_screen.dart:5:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\screens\music_page.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\music_page.dart:85:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\music_page.dart:179:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\music_page.dart:256:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\music_page.dart:258:78 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\music_page.dart:284:63 - deprecated_member_use
+warning - The declaration '_formatDuration' isn't referenced - lib\screens\music_page.dart:317:10 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\player_screen.dart:90:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\player_screen.dart:212:69 - deprecated_member_use
+  error - Undefined class 'Playlist' - lib\screens\playlist_detail_screen.dart:11:9 - undefined_class
+  error - The argument type 'Playlist' can't be assigned to the parameter type 'Song'.  - lib\screens\playlist_screen.dart:40:29 - argument_type_not_assignable
+  error - The argument type 'List<Playlist>' can't be assigned to the parameter type 'List<Song>'.  - lib\screens\playlist_screen.dart:45:57 - argument_type_not_assignable
+warning - Unused import: '../providers/playlist_provider.dart' - lib\screens\profile_screen.dart:6:8 - unused_import
+warning - Unused import: '../providers/audio_provider.dart' - lib\screens\profile_screen.dart:7:8 - unused_import
+warning - Unused import: '../providers/user_provider.dart' - lib\screens\profile_screen.dart:8:8 - unused_import
+warning - Unused import: '../theme/app_theme.dart' - lib\screens\root_screen.dart:4:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\screens\search_screen.dart:80:7 - avoid_print
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\screens\settings_screen.dart:33:15 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\settings_screen.dart:52:51 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\screens\youtube_player_screen.dart:68:15 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\auth_service.dart:56:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\deezer_service.dart:28:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\soundcloud_service.dart:32:7 - avoid_print
+   info - Use interpolation to compose strings and values - lib\services\spotify_service.dart:20:28 - prefer_interpolation_to_compose_strings
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:33:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:64:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:93:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:136:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:152:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:180:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:208:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\spotify_service.dart:235:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:37:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:53:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:116:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\youtube_service.dart:11:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\youtube_service.dart:39:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\glass_container.dart:45:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\glass_container.dart:48:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\glass_container.dart:55:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\glass_container.dart:56:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\mini_player.dart:43:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\mini_player.dart:47:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\mini_player.dart:67:55 - deprecated_member_use
+warning - Unused import: '../models/playlist_model.dart' - lib\widgets\song_card.dart:10:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\song_card.dart:41:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\song_card.dart:68:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\song_card.dart:80:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\song_card.dart:84:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\song_card.dart:108:54 - deprecated_member_use
+warning - The declaration '_showPlaylistMenu' isn't referenced - lib\widgets\song_card.dart:148:8 - unused_element
+   info - Don't use 'BuildContext's across async gaps - lib\widgets\song_card.dart:203:39 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\widgets\song_card.dart:204:46 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\widgets\song_card.dart:245:31 - use_build_context_synchronously
+

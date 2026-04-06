@@ -1,0 +1,4 @@
+﻿Analyzing musify_app...                                         
+
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\screens\library_screen.dart:270:17 - use_null_aware_elements
+

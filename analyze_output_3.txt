@@ -1,0 +1,6 @@
+﻿Analyzing musify_app...                                         
+
+warning - Unused import: '../providers/user_provider.dart' - lib\screens\profile_screen.dart:7:8 - unused_import
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\search_screen.dart:1:8 - unnecessary_import
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\widgets\song_card.dart:1:8 - unnecessary_import
+

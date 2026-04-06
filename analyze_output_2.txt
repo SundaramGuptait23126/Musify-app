@@ -1,0 +1,20 @@
+﻿Analyzing musify_app...                                         
+
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:16:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:30:7 - avoid_print
+warning - Unused import: '../services/supabase_service.dart' - lib\providers\favorites_provider.dart:4:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\screens\music_page.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\music_page.dart:85:7 - avoid_print
+warning - The declaration '_formatDuration' isn't referenced - lib\screens\music_page.dart:317:10 - unused_element
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\player_screen.dart:1:8 - unnecessary_import
+warning - Unused import: '../providers/user_provider.dart' - lib\screens\profile_screen.dart:7:8 - unused_import
+warning - Unused import: '../theme/app_theme.dart' - lib\screens\root_screen.dart:4:8 - unused_import
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\search_screen.dart:1:8 - unnecessary_import
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:21:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:53:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:69:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:132:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:197:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\supabase_service.dart:220:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\widgets\song_card.dart:126:27 - avoid_print
+

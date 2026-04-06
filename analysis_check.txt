@@ -1,0 +1,6 @@
+﻿Analyzing musify_app...                                         
+
+warning - The value of 'refresh' should be used - lib\screens\home_screen.dart:47:23 - unused_result
+warning - The value of 'refresh' should be used - lib\screens\home_screen.dart:48:23 - unused_result
+  error - The element type 'Widget?' can't be assigned to the list type 'Widget' - lib\screens\library_screen.dart:269:39 - list_element_type_not_assignable
+
